@@ -1,0 +1,608 @@
+{
+  "users": [
+    {
+      "id": "admin-id",
+      "username": "admin",
+      "password": "$2b$10$RllMTGibBjvqruquIG3ETufzcvecRUEFTzGgIvyc2zbQhlXKRndOu",
+      "role": "admin",
+      "name": "مدير النظام",
+      "phone": "01000000000",
+      "address": "المكتب الرئيسي - شارع الجمهورية",
+      "createdAt": "2026-07-14T12:01:02.599Z"
+    },
+    {
+      "id": "u-v7awykhaf",
+      "username": "raino",
+      "password": "$2b$10$gZHV4A7ixZXG6WlZnEY/cuFvPzjuFGP4xedzfhHx66EMpc9.zwtWu",
+      "role": "customer",
+      "name": "raino",
+      "phone": "324234234324",
+      "address": "4564565645",
+      "createdAt": "2026-07-14T12:40:25.117Z",
+      "updatedAt": "2026-07-14T12:41:38.845Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "صندوق شوكولاتة",
+      "category": "شوكولاتة",
+      "price": 180,
+      "description": "شوكولاتة بسيطة ومناسبة للبيت أو كهدية صغيرة.",
+      "ingredients": "شوكولاتة، كراميل، فانيليا، مكسرات.",
+      "image": "https://images.unsplash.com/photo-1548907040-4d42b3228b3a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p2",
+      "name": "ماكرون بسيط",
+      "category": "ماكرون فرنسي",
+      "price": 220,
+      "description": "ماكرون لطيف ومناسب للضيافة أو أي وقت.",
+      "ingredients": "دقيق اللوز، بياض البيض، سكر، شوكولاتة، فانيليا.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p3",
+      "name": "تارت بالفستق",
+      "category": "تارت",
+      "price": 45,
+      "description": "تارت سهل ومناسب للغداء أو القهوة.",
+      "ingredients": "زبدة، فستق، كريمة، ليمون.",
+      "image": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p4",
+      "name": "ترافل بالشوكولاتة",
+      "category": "شوكولاتة",
+      "price": 140,
+      "description": "ترافل بالشوكولاتة والملح بشكل بسيط ومقبول.",
+      "ingredients": "شوكولاتة، كريمة، زبدة، ملح.",
+      "image": "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p5",
+      "name": "شوكولاتة بالكراميل",
+      "category": "شوكولاتة",
+      "price": 95,
+      "description": "شوكولاتة بالكراميل ومناسبة للبيت أو هدية صغيرة.",
+      "ingredients": "شوكولاتة، كراميل، بيكان، كريمة.",
+      "image": "https://images.unsplash.com/photo-1581798459219-318e76aecc7b?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p6",
+      "name": "ماكرون بالقهوة",
+      "category": "ماكرون فرنسي",
+      "price": 110,
+      "description": "ماكرون بالشوكولاتة والقهوة بشكل بسيط ومشبع.",
+      "ingredients": "دقيق اللوز، كاكاو، شوكولاتة، قهوة.",
+      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p7",
+      "name": "تارت بالتوت والليمون",
+      "category": "تارت",
+      "price": 42,
+      "description": "تارت مع طعم ليمون وتوت مناسب للغداء أو القهوة.",
+      "ingredients": "ليمون، توت، بيض، زبدة.",
+      "image": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p8",
+      "name": "بقلاوة بالمسك",
+      "category": "حلويات شرقية",
+      "price": 160,
+      "description": "بقلاوة بنكهة لطيفة ومناسبة للعائلة أو الضيوف.",
+      "ingredients": "فيلو، سمن، فستق، ماء ورد.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T11:53:03.561Z"
+    },
+    {
+      "id": "p9",
+      "name": "كيكة الشوكولاتة المخملية",
+      "category": "كيك",
+      "price": 250,
+      "description": "كيكة شوكولاتة غنية بالكريمة الناعمة ومزينة برقائق الشوكولاتة البلجيكية الفاخرة.",
+      "ingredients": "كاكاو خام، كريمة مخفوقة، دقيق، بيض، فانيليا طبيعية.",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p10",
+      "name": "كعكة الفراولة الطازجة",
+      "category": "كيك",
+      "price": 210,
+      "description": "كيك إسفنجي خفيف مغطى بطبقات الكريمة الطازجة وقطع الفراولة الحمراء الشهية.",
+      "ingredients": "دقيق، سكر، فراولة طازجة، كريمة طازجة، بيض.",
+      "image": "https://images.unsplash.com/photo-1464349110291-1f5b13f68c1a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p11",
+      "name": "تارت الكراميل والبيكان",
+      "category": "تارت",
+      "price": 55,
+      "description": "قاعدة مقرمشة محشوة بالكراميل المملح الغني وحبات البيكان المحمصة اللذيذة.",
+      "ingredients": "زبدة، بيكان، كراميل، ملح بحري، دقيق.",
+      "image": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p12",
+      "name": "تارت الفواكه الاستوائية",
+      "category": "تارت",
+      "price": 48,
+      "description": "تارت كلاسيكي مخبوز مع الكاسترد الكريمي الناعم ومغطى بقطع الكيوي والمانجو والكرز.",
+      "ingredients": "كاسترد، كيوي، مانجو، كرز، عجينة التارت الهشة.",
+      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p13",
+      "name": "تشيز كيك اللوتس",
+      "category": "كيك",
+      "price": 230,
+      "description": "تشيز كيك مخبوز على الطريقة النيويوركية الغنية مع زبدة وبسكويت اللوتس المقرمش.",
+      "ingredients": "جبنة كريمية، بسكويت لوتس، زبدة لوتس، كريمة سائلة.",
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p14",
+      "name": "بسبوسة فاخرة بالقشطة",
+      "category": "حلويات شرقية",
+      "price": 120,
+      "description": "بسبوسة شرقية تقليدية غنية بالسمن البلدي واللوز، محشوة بطبقة غنية من القشطة الطازجة.",
+      "ingredients": "سميد، سمن بلدي، قشطة، شربات، لوز محمص.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p15",
+      "name": "كيك ريد فيلفيت الملكي",
+      "category": "كيك",
+      "price": 240,
+      "description": "كيك ريد فيلفيت فاخر بطبقات كريمة الجبن الغنية والناعمة.",
+      "ingredients": "دقيق، بنجر أحمر طبيعي، جبنة كريمية، زبدة، سكر.",
+      "image": "https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p16",
+      "name": "كيكة العسل الروسية",
+      "category": "كيك",
+      "price": 260,
+      "description": "كيكة العسل المتعددة الطبقات بنكهة الكراميل والعسل الطبيعي المميز.",
+      "ingredients": "عسل نحل طبيعي، زبدة، بيض، قشطة، دقيق.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p17",
+      "name": "كيك الجزر بالجوز",
+      "category": "كيك",
+      "price": 190,
+      "description": "كيك الجزر الكلاسيكي مع قطع الجوز المقرمشة وبهارات القرفة العطرية وكريمة الجبن.",
+      "ingredients": "جزر مبشور، جوز (عين جمل)، قرفة، جبن كريمي، دقيق.",
+      "image": "https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p18",
+      "name": "سوفليه الشوكولاتة الذائبة",
+      "category": "كيك",
+      "price": 65,
+      "description": "سوفليه ساخن مخبوز بعناية ومحشو بقلب شوكولاتة ذائبة غنية ولذيثة.",
+      "ingredients": "شوكولاتة داكنة، بيض، زبدة، سكر، دقيق.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p19",
+      "name": "كيك الفستق الوردي",
+      "category": "كيك",
+      "price": 270,
+      "description": "كيك الفستق الفاخر المزين بكريمة ماء الورد وبتلات الورد الصالحة للأكل.",
+      "ingredients": "فستق حلبي مطحون، ماء ورد، كريمة مخفوقة، دقيق، سكر.",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p20",
+      "name": "مولتن كيك الكراميل",
+      "category": "كيك",
+      "price": 70,
+      "description": "كيك مخبوز محشو بصلصة الكراميل المملح الساخنة والذائبة.",
+      "ingredients": "كراميل، زبدة، بيض، دقيق، ملح بحري.",
+      "image": "https://images.unsplash.com/photo-1511018556340-d16986a1c194?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p21",
+      "name": "تشيز كيك التوت الأزرق",
+      "category": "كيك",
+      "price": 220,
+      "description": "تشيز كيك بارد غني ومغطى بصلصة التوت الأزرق الطبيعية واللذيذة.",
+      "ingredients": "جبنة كريمية، بسكويت مقرمش، زبدة، توت أزرق، جيلاتين طبيعي.",
+      "image": "https://images.unsplash.com/photo-1524351199679-46cddf530c04?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p22",
+      "name": "كاب كيك الفانيليا الملون",
+      "category": "كيك",
+      "price": 25,
+      "description": "كب كيك كلاسيكي هش بنكهة الفانيليا ومغطى بكريمة مخفوقة ملونة ولذيذة.",
+      "ingredients": "دقيق، فانيليا طبيعية، زبدة، سكر، زينة سكرية ملونة.",
+      "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p23",
+      "name": "علبة برالين بلجيكي فاخر",
+      "category": "شوكولاتة",
+      "price": 350,
+      "description": "مجموعة فاخرة من حبات الشوكولاتة البلجيكية المحشوة بالبرالين والكراميل والمكسرات.",
+      "ingredients": "شوكولاتة بلجيكية، برالين بندق، زبدة كاكاو، لوز.",
+      "image": "https://images.unsplash.com/photo-1548907040-4d42b3228b3a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p24",
+      "name": "ألواح شوكولاتة داكنة بالبندق",
+      "category": "شوكولاتة",
+      "price": 80,
+      "description": "شوكولاتة داكنة ٧٠٪ كاكاو غنية بحبات البندق المحمص والمقرمش.",
+      "ingredients": "شوكولاتة داكنة، كاكاو ٧٠٪، بندق محمص كامل.",
+      "image": "https://images.unsplash.com/photo-1548907040-4d42b3228b3a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p25",
+      "name": "كرات الكمأة الفاخرة (ترافل)",
+      "category": "شوكولاتة",
+      "price": 180,
+      "description": "كرات شوكولاتة ذائبة مغطاة بمسحوق الكاكاو الفاخر على الطريقة الفرنسية.",
+      "ingredients": "كريمة ثقيلة، شوكولاتة خام، زبدة، مسحوق كاكاو بودرة.",
+      "image": "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p26",
+      "name": "شوكولاتة بيضاء بالفستق",
+      "category": "شوكولاتة",
+      "price": 95,
+      "description": "شوكولاتة بيضاء كريمية غنية بحبات الفستق الحلبي الأخضر الطازج.",
+      "ingredients": "زبدة كاكاو، حليب مجفف، فستق حلبي، سكر، فانيليا.",
+      "image": "https://images.unsplash.com/photo-1581798459219-318e76aecc7b?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p27",
+      "name": "شوكولاتة بالكرز والبرتقال",
+      "category": "شوكولاتة",
+      "price": 110,
+      "description": "مزيج منعش من الشوكولاتة الداكنة مع قطع الكرز المجفف وقشر البرتقال المعسل.",
+      "ingredients": "شوكولاتة داكنة، كرز مجفف، قشر برتقال، زبدة كاكاو.",
+      "image": "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p28",
+      "name": "أصابع الشوكولاتة المقرمشة",
+      "category": "شوكولاتة",
+      "price": 85,
+      "description": "أصابع الويفر المقرمشة المغطاة بالكامل بطبقة سميكة من شوكولاتة الحليب الفاخرة.",
+      "ingredients": "دقيق، سكر، شوكولاتة الحليب، زبدة، نشا.",
+      "image": "https://images.unsplash.com/photo-1548907040-4d42b3228b3a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p29",
+      "name": "بونبون الشوكولاتة بالنعناع",
+      "category": "شوكولاتة",
+      "price": 120,
+      "description": "قطع شوكولاتة صغيرة محشوة بكريمة النعناع المنعشة والباردة.",
+      "ingredients": "شوكولاتة داكنة، زيت نعناع طبيعي، سكر بودرة، كريمة.",
+      "image": "https://images.unsplash.com/photo-1548907040-4d42b3228b3a?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p30",
+      "name": "تارت الفراولة بالكريمة",
+      "category": "تارت",
+      "price": 46,
+      "description": "تارت مقرمش محشو بكريمة الباستيري الغنية ومزين بحبات الفراولة الحمراء الطازجة.",
+      "ingredients": "فراولة طازجة، جيلاتين، دقيق، زبدة، باستيري كريم.",
+      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p31",
+      "name": "تارت التفاح والقرفة الكلاسيكي",
+      "category": "تارت",
+      "price": 44,
+      "description": "تارت التفاح الدافئ بنكهة القرفة والزنجبيل ومزين بشرائح التفاح الرائعة.",
+      "ingredients": "تفاح، قرفة، زبدة، دقيق، سكر بني، عسل.",
+      "image": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p32",
+      "name": "تارت الشوكولاتة الداكنة المملحة",
+      "category": "تارت",
+      "price": 50,
+      "description": "تارت غني بالكامل بجاناش الشوكولاتة الداكنة ولمسة خفيفة من ملح البحر البحري المميز.",
+      "ingredients": "شوكولاتة داكنة، ملح بحري، زبدة، كريمة ثقيلة، دقيق.",
+      "image": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p33",
+      "name": "تارت ليمون ميرانغ الفاخر",
+      "category": "تارت",
+      "price": 48,
+      "description": "تارت منعش بحشوة كريمة الليمون الحامضة ومغطى بطبقة كثيفة من الميرانغ المحمص.",
+      "ingredients": "ليمون طازج، ميرانغ بيض، سكر، زبدة، دقيق.",
+      "image": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p34",
+      "name": "تارت النوتيلا والموز",
+      "category": "تارت",
+      "price": 45,
+      "description": "قاعدة تارت هشة محشوة بشوكولاتة نوتيلا اللذيثة وشرائح الموز الطازج.",
+      "ingredients": "نوتيلا، موز طازج، دقيق، زبدة، قشطة.",
+      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p35",
+      "name": "كنافة نابلسية بالجبن",
+      "category": "حلويات شرقية",
+      "price": 130,
+      "description": "كنافة نابلسية دافئة ومقرمشة مع الجبن العكاوي الفاخر مغطاة بالشربات الساخن والفستق.",
+      "ingredients": "كنافة، جبن عكاوي، سمن بلدي، شربات، فستق حلبي.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p36",
+      "name": "مشكل حلويات شرقية فاخرة",
+      "category": "حلويات شرقية",
+      "price": 240,
+      "description": "تشكيلة من بسبوسة، بقلاوة، كنافة، وأصابع زينب المحضرة بالسمن البلدي.",
+      "ingredients": "سميد، سمن بلدي، فستق، مكسرات، شربات، كنافة.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p37",
+      "name": "أصابع بقلاوة بالفستق",
+      "category": "حلويات شرقية",
+      "price": 150,
+      "description": "رقائق الفيلو الهشة والذهبية الملفوفة بعناية ومحشوة بالفستق الحلبي الغني.",
+      "ingredients": "رقائق فيلو، فستق حلبي مطحون، سمن بلدي، شربات.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p38",
+      "name": "رموش الست الذهبية",
+      "category": "حلويات شرقية",
+      "price": 100,
+      "description": "قطع رموش الست الشهية والناعمة تذوب بالفم ومسقية بالشربات الخفيف.",
+      "ingredients": "دقيق، سميد، سمن، جوز هند، شربات.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p39",
+      "name": "بلح الشام بالقشطة",
+      "category": "حلويات شرقية",
+      "price": 110,
+      "description": "أصابع بلح الشام المقرمشة والمحشوة بالقشطة البلدية الطازجة والمزينة بالفستق.",
+      "ingredients": "دقيق، بيض، نشا، قشطة بلدي، فستق حلبي، شربات.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p40",
+      "name": "عش البلبل بالفستق",
+      "category": "حلويات شرقية",
+      "price": 160,
+      "description": "كنافة عش البلبل المقرمشة والمحشوة بحبات الفستق الحلبي الكامل والشهي.",
+      "ingredients": "كنافة شعر، فستق حلبي كامل، سمن بلدي، شربات غليظ.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p41",
+      "name": "بسبوسة بالبندق والمكسرات",
+      "category": "حلويات شرقية",
+      "price": 115,
+      "description": "بسبوسة شرقية غنية بالسمن ومغطاة بالبندق واللوز المحمص الذهبي.",
+      "ingredients": "سميد، سمن بلدي، حليب، سكر، بندق، لوز.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p42",
+      "name": "أصابع زينب المقرمشة",
+      "category": "حلويات شرقية",
+      "price": 75,
+      "description": "أصابع زينب التقليدية المقلية بعناية حتى الاحمرار والمسقية بالشربات العطري.",
+      "ingredients": "دقيق، سميد، خميرة، يانسون، شربات.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p43",
+      "name": "ماكرون الفستق الفاخر",
+      "category": "ماكرون فرنسي",
+      "price": 110,
+      "description": "حبات ماكرون فرنسي باللون الأخضر الزاهي محشو بكريمة غنية بنكهة الفستق الطبيعي.",
+      "ingredients": "دقيق لوز، بياض بيض، سكر، زبدة فستق طبيعي.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p44",
+      "name": "ماكرون اللافندر والليمون",
+      "category": "ماكرون فرنسي",
+      "price": 120,
+      "description": "ماكرون ناعم ومميز بمزيج عطري من زهور اللافندر الطبيعي وكريمة الليمون المنعشة.",
+      "ingredients": "دقيق لوز، لافندر مجفف، ليمون، بيض، زبدة.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p45",
+      "name": "ماكرون التوت البري الأحمر",
+      "category": "ماكرون فرنسي",
+      "price": 115,
+      "description": "ماكرون فرنسي أحمر جذاب ومحشو بصلصة التوت البري المركزة والحامضة.",
+      "ingredients": "دقيق لوز، توت بري مجفف، بياض بيض، كريمة.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p46",
+      "name": "ماكرون الشوكولاتة البلجيكية",
+      "category": "ماكرون فرنسي",
+      "price": 110,
+      "description": "ماكرون غامق ولذيذ محشو بجاناش الشوكولاتة البلجيكية الداكنة ٦٥٪.",
+      "ingredients": "دقيق لوز، كاكاو بودرة، بياض بيض، شوكولاتة بلجيكية.",
+      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p47",
+      "name": "ماكرون الفانيليا والكراميل",
+      "category": "ماكرون فرنسي",
+      "price": 110,
+      "description": "ماكرون فرنسي محشو بكريمة الفانيليا البوربون وخطوط الكراميل المملح.",
+      "ingredients": "دقيق لوز، فانيليا بوربون، كراميل مملح، زبدة.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p48",
+      "name": "ماكرون ماء الورد والهيل",
+      "category": "ماكرون فرنسي",
+      "price": 125,
+      "description": "مزيج ساحر من النكهات الشرقية والفرنسية بماء الورد العطري والمسك والهيل.",
+      "ingredients": "دقيق لوز، بياض بيض، ماء ورد، هيل مطحون، زبدة.",
+      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p49",
+      "name": "تراميسو كلاسيكي إيطالي",
+      "category": "كيك",
+      "price": 85,
+      "description": "حلوى التراميسو الإيطالية الشهيرة بطبقات البسكويت المغمس بالقهوة الإسبريسو وكريمة الماسكاربوني.",
+      "ingredients": "جبن ماسكاربوني، قهوة إسبريسو، بسكويت ليدي فينجر، كاكاو.",
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p50",
+      "name": "إكلير الشوكولاتة الطازج",
+      "category": "كيك",
+      "price": 40,
+      "description": "حلوى الشو الفرنسية الخفيفة المحشوة بكريمة الكاسترد والمغطاة بالشوكولاتة اللامعة.",
+      "ingredients": "بيض، زبدة، دقيق، حليب، كاسترد، شوكولاتة غامقة.",
+      "image": "https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p51",
+      "name": "غريبة ناعمة باللوز",
+      "category": "حلويات شرقية",
+      "price": 90,
+      "description": "حبات الغريبة الشرقية الناعمة جداً التي تذوب بالفم ومزينة بحبة لوز كاملة.",
+      "ingredients": "دقيق، سمن بلدي، سكر بودرة، لوز مقشر.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p52",
+      "name": "بسكويت الكوكيز بالرقائق",
+      "category": "شوكولاتة",
+      "price": 30,
+      "description": "بسكويت كوكيز أمريكي كلاسيكي محضر بالزبدة الطازجة والعديد من رقائق الشوكولاتة الذائبة.",
+      "ingredients": "دقيق، زبدة بني، رقائق شوكولاتة، سكر أسمر، بيض.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p53",
+      "name": "كعك العيد بالفستق",
+      "category": "حلويات شرقية",
+      "price": 140,
+      "description": "كعك العيد الفاخر والناعم المحشو بالعجمية اللذيذة والفستق الحلبي.",
+      "ingredients": "دقيق، سمن بلدي، ريحة كعك، عجمية، فستق حلبي.",
+      "image": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p54",
+      "name": "موس الشوكولاتة الداكنة",
+      "category": "شوكولاتة",
+      "price": 70,
+      "description": "موس الشوكولاتة الفرنسي الكثيف والمزين ببتلات الشوكولاتة والنعناع المنعش.",
+      "ingredients": "شوكولاتة بلجيكية داكنة، بيض، كريمة مخفوقة، سكر.",
+      "image": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    },
+    {
+      "id": "p55",
+      "name": "تارت جوز الهند المحمص",
+      "category": "تارت",
+      "price": 42,
+      "description": "تارت مقرمش بحشوة جوز الهند الكريمية ومغطى بقطع جوز الهند المحمصة والمقرمشة.",
+      "ingredients": "جوز هند، حليب مكثف، زبدة، دقيق، بيض.",
+      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800",
+      "createdAt": "2026-07-14T12:15:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "AND-283912",
+      "userId": "u-v7awykhaf",
+      "customerName": "raino",
+      "customerPhone": "01000000000",
+      "deliveryAddress": "ابلابل",
+      "specialNote": "",
+      "items": [
+        {
+          "productId": "p2",
+          "name": "ماكرون بسيط",
+          "price": 220,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&q=80&w=800"
+        },
+        {
+          "productId": "p6",
+          "name": "ماكرون بالقهوة",
+          "price": 110,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=800"
+        }
+      ],
+      "subtotal": 330,
+      "deliveryFee": 20,
+      "total": 350,
+      "status": "pending",
+      "createdAt": "2026-07-14T12:40:53.121Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Sweets Studio Menu",
+  "description": "An interactive, high-end e-commerce menu for a luxury sweets studio featuring category filtering, a smooth slide-out cart drawer, and a fluid quick-view product modal with a premium Arabic design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
